@@ -27,3 +27,42 @@ src/
 ├── hooks/        # Custom hooks (debouncing, URL query state synchronization)
 ├── App.jsx       # Main application layout and state orchestration
 └── main.jsx      # Application entry point
+```
+
+## How to Run Locally
+
+### Prerequisites
+- **Node.js** (v18 or higher recommended)
+- **npm** (comes bundled with Node.js)
+
+### Setup & Start
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Dibyasundar444/gutendex-book-explorer.git
+   cd gutendex-book-explorer
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Configure environment variables (optional):**
+   The app defaults to `https://gutendex.com` automatically. To set or override it locally, create or modify `.env` or `.env.local` file in the project root:
+   ```env
+   VITE_GUTENDEX_API_BASE_URL=https://gutendex.com
+   ```
+
+4. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+### Available Scripts
+
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | Starts the Vite development server |
+| `npm run build` | Creates the production build in `dist/` |
+| `npm run preview` | Previews the production build locally |
